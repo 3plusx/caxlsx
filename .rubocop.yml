@@ -52,6 +52,17 @@ Naming/PredicateMethod:
   Exclude:
     - 'test/**/*'
 
+Naming/FileName:
+  Exclude:
+    - "lib/axlsx/drawing/doughnut_3D_chart.rb"
+    - "lib/axlsx/drawing/bar_3D_chart.rb"
+    - "lib/axlsx/drawing/line_3D_chart.rb"
+    - "lib/axlsx/drawing/pie_3D_chart.rb"
+    - "lib/axlsx/drawing/view_3D.rb"
+    - "test/drawing/tc_bar_3D_chart.rb"
+    - "test/drawing/tc_pie_3D_chart.rb"
+    - "test/drawing/tc_view_3D.rb"
+
 Packaging:
   Enabled: true
 
